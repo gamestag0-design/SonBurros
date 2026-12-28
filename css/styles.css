@@ -632,3 +632,16 @@ body {
     width:85%;
     margin:auto;
 }
+
+.mapa {
+    width: 100%;
+    max-width: 430px;
+    margin: 0 auto;
+}
+
+.mapa iframe {
+    width: 100%;
+    height: clamp(300px, 50vw, 450px);
+    border: 0;
+    display: block;
+}
