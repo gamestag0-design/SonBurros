@@ -34,10 +34,7 @@ body {
     text-align: center;
     border-bottom: 3px double var(--line);
 
-    background:
-        
-        url("https://raw.githubusercontent.com/gamestag0-design/SonBurros/main/Imagenes/logo%20(2).png");
-
+    background-image: url("https://raw.githubusercontent.com/gamestag0-design/SonBurros/main/Imagenes/logo%20(2).png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
