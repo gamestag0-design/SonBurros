@@ -1,0 +1,15 @@
+SONBURROS - estructura organizada
+
+Archivos:
+- index.html: estructura y contenido de las tres secciones.
+- css/styles.css: estilos visuales, organizados por bloques.
+- js/app.js: navegación entre Menú, Novedades y Contacto.
+
+IMPORTANTE:
+Conserva las imágenes originales en la misma carpeta que index.html,
+o crea una carpeta assets y actualiza las rutas src de las imágenes en index.html.
+Los nombres de archivo de imagen se conservaron tal como estaban en el código original.
+
+Para probar:
+1. Abre esta carpeta en Visual Studio Code.
+2. Abre index.html con Live Server o Live Preview.
