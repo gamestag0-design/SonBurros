@@ -897,3 +897,24 @@ body {
     align-items: center;
     gap: 16px;
 }
+
+css
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    .contact-card {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .social-links {
+        flex-wrap: wrap;
+    }
+}
