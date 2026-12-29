@@ -387,7 +387,7 @@ body {
 }
 
 .ingredients {
-    font-size:16px;
+    font-size:18px;
     line-height:1.42;
     margin:0;
 }
@@ -413,7 +413,7 @@ body {
     align-items:center;
     gap:3px;
     min-width:0;
-    font:15px Georgia,serif;
+    font:14px Georgia,serif;
 }
 
 .extra-item img {
