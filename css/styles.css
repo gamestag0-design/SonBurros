@@ -53,7 +53,7 @@ body {
     letter-spacing:3px;
     font-weight:bold;
     color:#70402b;
-    margin-top:px;
+    margin-top:3px;
 }
 
 /* SECCIONES Y TÍTULOS */.feature {
@@ -411,7 +411,7 @@ body {
 .extra-item {
     display:flex;
     align-items:center;
-    gap:5px;
+    gap:3px;
     min-width:0;
     font:16px Georgia,serif;
 }
@@ -439,6 +439,7 @@ body {
 .drinks-layout ul {
     flex:1;
     padding-left:18px;
+    font:16px Georgia,serif;
 }
 
 .drinks-layout img {
@@ -633,6 +634,247 @@ body {
     margin:auto;
 }
 
+
+/* PRECIOS POR TAMAÑO - SONBURROS */
+.dish {
+    grid-template-columns: 96px minmax(0, 1fr) 128px;
+    align-items: center;
+    gap: 10px;
+}
+
+.dish:nth-child(even) {
+    flex-direction: initial;
+}
+
+.dish .emblem {
+    width: 96px;
+    height: 132px;
+}
+
+.dish .details {
+    min-width: 0;
+}
+
+.dish-heading {
+    display: block;
+    margin-bottom: 7px;
+}
+
+.dish .price {
+    display: none;
+}
+
+.dish-prices {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.dish-prices p {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+    margin: 0;
+    padding: 6px 7px;
+    border: 1px solid #3d160f;
+    border-radius: 7px;
+    background: #741d19;
+    color: #ffe6b4;
+    box-shadow: inset 0 0 0 1px #d7a65f;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    line-height: 1.15;
+}
+
+.dish-prices p strong {
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+@media (max-width: 430px) {
+    .dish {
+        grid-template-columns: 82px minmax(0, 1fr) 112px;
+        gap: 7px;
+        padding: 13px 2px;
+    }
+
+    .dish .emblem {
+        width: 82px;
+        height: 112px;
+    }
+
+    .dish h2 {
+        font-size: 21px;
+        overflow-wrap: anywhere;
+    }
+
+    .ingredients {
+        font-size: 13px;
+        line-height: 1.35;
+        padding-left: 15px;
+    }
+
+    .slogan {
+        font-size: 12px;
+    }
+
+    .dish-prices p {
+        padding: 6px 5px;
+        font-size: 11px;
+    }
+
+    .dish-prices p strong {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 360px) {
+    .dish {
+        grid-template-columns: 70px minmax(0, 1fr) 100px;
+        gap: 5px;
+    }
+
+    .dish .emblem {
+        width: 70px;
+        height: 100px;
+    }
+
+    .dish h2 {
+        font-size: 18px;
+    }
+
+    .ingredients {
+        font-size: 12px;
+        padding-left: 13px;
+    }
+
+    .dish-prices p {
+        font-size: 10px;
+        padding: 5px 4px;
+    }
+
+    .dish-prices p strong {
+        font-size: 12px;
+    }
+}
+
+
+/* CORRECCIÓN DE ESTRUCTURA: imagen | ingredientes | precios */
+.dish {
+    display: grid;
+    grid-template-columns: 96px minmax(0, 1fr) 128px;
+    align-items: center;
+    gap: 10px;
+}
+
+.dish:nth-child(even) {
+    flex-direction: initial;
+}
+
+.dish .details {
+    min-width: 0;
+    width: auto;
+}
+
+.dish-heading {
+    display: block;
+    margin-bottom: 7px;
+}
+
+.dish-prices {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+    align-self: center;
+}
+
+.dish-prices p {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+    margin: 0;
+    padding: 6px 7px;
+    border: 1px solid #3d160f;
+    border-radius: 7px;
+    background: #741d19;
+    color: #ffe6b4;
+    box-shadow: inset 0 0 0 1px #d7a65f;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    line-height: 1.15;
+}
+
+.dish-prices p strong {
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+@media (max-width: 430px) {
+    .dish {
+        grid-template-columns: 82px minmax(0, 1fr) 112px;
+        gap: 7px;
+    }
+
+    .dish .emblem {
+        width: 82px;
+        height: 112px;
+    }
+
+    .dish h2 {
+        font-size: 21px;
+    }
+
+    .ingredients {
+        font-size: 13px;
+        line-height: 1.35;
+        padding-left: 15px;
+    }
+
+    .dish-prices p {
+        padding: 6px 5px;
+        font-size: 11px;
+    }
+
+    .dish-prices p strong {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 360px) {
+    .dish {
+        grid-template-columns: 70px minmax(0, 1fr) 100px;
+        gap: 5px;
+    }
+
+    .dish .emblem {
+        width: 70px;
+        height: 100px;
+    }
+
+    .dish h2 {
+        font-size: 18px;
+    }
+
+    .ingredients {
+        font-size: 12px;
+        padding-left: 13px;
+    }
+
+    .dish-prices p {
+        font-size: 10px;
+        padding: 5px 4px;
+    }
+
+    .dish-prices p strong {
+        font-size: 12px;
+    }
+}
+
+
 .mapa {
     width: 100%;
     max-width: 430px;
@@ -647,4 +889,11 @@ body {
     border: 0;
     display: block;
     box-sizing: border-box;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
 }

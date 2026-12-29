@@ -1,0 +1,650 @@
+/* VARIABLES Y BASE */:root {
+    --paper:#f1d9a9;
+    --paper2:#e8c88f;
+    --ink:#28170f;
+    --wine:#781d18;
+    --wood:#32170f;
+    --gold:#d4a65d;
+    --line:#b58a52;
+}
+
+* {
+    box-sizing:border-box;
+}
+
+body {
+    margin:0;
+    background:#21140f;
+    color:var(--ink);
+    font-family:Arial,sans-serif;
+}
+
+/* CONTENEDOR Y ENCABEZADO */.app {
+    max-width:520px;
+    min-height:100svh;
+    margin:auto;
+    background:radial-gradient(ellipse at 20% 0%,#fff0c7 0%,transparent 55%),linear-gradient(135deg,var(--paper),var(--paper2));
+    padding-bottom:88px;
+    position:relative;
+    box-shadow:0 0 40px #0008;
+}
+
+.top {
+    padding: 250px 20px 80px;
+    text-align: center;
+    border-bottom: 3px double var(--line);
+
+    background-image: url("https://raw.githubusercontent.com/gamestag0-design/SonBurros/main/Imagenes/logo%20(2).webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.brand {
+    width:126px;
+    height:140px;
+    object-fit:contain;
+    mix-blend-mode:multiply;
+}
+
+.tag {
+    font-family:Georgia,serif;
+    font-size:11px;
+    letter-spacing:3px;
+    font-weight:bold;
+    color:#70402b;
+    margin-top:px;
+}
+
+/* SECCIONES Y TÍTULOS */.feature {
+    margin:14px 14px 18px;
+    padding:13px 12px;
+    border:2px solid #4b2618;
+    border-radius:8px;
+    background:linear-gradient(145deg,#4a2418,#24120d);
+    color:#f4d8a4;
+    text-align:center;
+    box-shadow:inset 0 0 0 2px #b88649;
+}
+
+.feature .small {
+    font-family:Georgia,serif;
+    letter-spacing:3px;
+    font-size:11px;
+}
+
+.feature .long {
+    font-family:Georgia,serif;
+    font-weight:900;
+    font-size:32px;
+    letter-spacing:2px;
+    text-shadow:2px 2px #000;
+}
+
+.feature .plus {
+    color:#f1bb4b;
+    font-weight:900;
+    font-size:18px;
+}
+
+.section-title {
+    text-align:center;
+    margin:18px 0 12px;
+    font-family:Georgia,serif;
+    font-weight:900;
+    letter-spacing:4px;
+    font-size:24px;
+    color:#f3dfb8;
+    background:var(--wood);
+    padding:9px 20px;
+    clip-path:polygon(5% 0,95% 0,100% 50%,95% 100%,5% 100%,0 50%);
+    text-shadow:1px 2px #000;
+}
+
+/* PLATILLOS */.dishes {
+    padding:0 14px;
+}
+
+.dish {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:14px 4px 16px;
+    border-bottom:1px dashed #9d7548;
+    min-height:142px;
+}
+
+.dish:nth-child(even) {
+    flex-direction:row-reverse;
+}
+
+.dish .emblem {
+    width:106px;
+    height:106px;
+    flex:0 0 106px;
+    object-fit:contain;
+    border-radius:50%;
+    mix-blend-mode:multiply;
+}
+
+.details {
+    min-width:0;
+    flex:1;
+}
+
+.dish h2 {
+    font-family:Impact,'Arial Narrow',Georgia,serif;
+    font-stretch:condensed;
+    font-size:clamp(21px,6vw,29px);
+    line-height:1;
+    margin:0 0 7px;
+    letter-spacing:1px;
+    color:#24140e;
+    text-shadow:1px 1px #b68a52;
+}
+
+.price {
+    display:inline-block;
+    background:#741d19;
+    color:#ffe6b4;
+    border:2px solid #3d160f;
+    padding:4px 9px;
+    font-family:Georgia,serif;
+    font-weight:bold;
+    font-size:16px;
+    box-shadow:inset 0 0 0 1px #d7a65f;
+    margin:0 0 6px;
+}
+
+.ingredients {
+    font-size:13px;
+    line-height:1.45;
+    margin:0;
+    padding-left:17px;
+}
+
+.slogan {
+    font-family:Georgia,serif;
+    font-style:italic;
+    font-size:13px;
+    color:#70402b;
+    margin:7px 0 0;
+}
+
+/* EXTRAS */.extras {
+    margin:17px 14px;
+    padding:13px;
+    border:2px solid #57301e;
+    border-radius:9px;
+    background:#f6e2bc;
+}
+
+.extras h3 {
+    text-align:center;
+    font:900 21px Georgia,serif;
+    letter-spacing:2px;
+    margin:0 0 8px;
+    color:#3b2015;
+}
+
+.extras p {
+    margin:0;
+    text-align:center;
+    font-size:13px;
+    line-height:1.8;
+}
+
+/* BEBIDAS */.drinks {
+    margin:12px 14px;
+    padding:13px;
+    border:2px solid #57301e;
+    border-radius:9px;
+}
+
+.drinks h3 {
+    margin:0 0 8px;
+    text-align:center;
+    font:900 21px Georgia,serif;
+    letter-spacing:2px;
+}
+
+.drinks ul {
+    margin:0;
+    font-size:14px;
+    line-height:1.8;
+}
+
+/* NOVEDADES Y CONTENIDO PROMOCIONAL */.promo {
+    padding:14px;
+}
+
+.promo img {
+    width:100%;
+    display:block;
+    border:4px solid #3b1e13;
+    border-radius:8px;
+}
+
+.notice {
+    font:italic 14px Georgia,serif;
+    text-align:center;
+    margin:10px 0;
+    color:#61351f;
+}
+
+/* CONTACTO */.contact {
+    padding:10px 18px 24px;
+}
+
+.contact-card {
+    background:#f8e6c4;
+    border:2px solid #603720;
+    border-radius:10px;
+    padding:17px;
+    margin:12px 0;
+}
+
+.contact-card h3 {
+    font:900 19px Georgia,serif;
+    margin:0 0 12px;
+}
+
+.contact-card p {
+    margin:8px 0;
+    font-size:15px;
+}
+
+.contact a {
+    color:#74221b;
+    font-weight:bold;
+}
+
+.muted {
+    color:#77583a;
+    font-size:13px;
+}
+
+/* NAVEGACIÓN Y PIE DE PÁGINA */.nav {
+    position:fixed;
+    bottom:0;
+    left:50%;
+    transform:translateX(-50%);
+    width:min(520px,100%);
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    padding:8px 10px calc(8px + env(safe-area-inset-bottom));
+    background:#32170f;
+    border-top:3px solid #a8793f;
+    z-index:10;
+    box-shadow:0 -5px 16px #0003;
+}
+
+.nav button {
+    border:0;
+    background:transparent;
+    color:#d9bd8d;
+    font: bold 12px Arial;
+    padding:5px 2px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:4px;
+    flex-direction:column;
+}
+
+.nav button.active {
+    color:#fff0c9;
+}
+
+.nav .ico {
+    font-size:21px;
+}
+
+/* SECCIONES Y TÍTULOS */.view {
+    display:none;
+}
+
+.view.active {
+    display:block;
+}
+
+/* NAVEGACIÓN Y PIE DE PÁGINA */.foot {
+    text-align:center;
+    padding:12px;
+    color:#795437;
+    font:italic 12px Georgia,serif;
+}
+
+@media(min-width:700px) {
+
+/* VARIABLES Y BASE */    body {
+        padding:18px 0;
+    }
+
+/* CONTENEDOR Y ENCABEZADO */    .app {
+        border:5px double #8c6037;
+        border-radius:14px;
+        overflow:hidden;
+        min-height:calc(100svh - 36px);
+    }
+
+/* NAVEGACIÓN Y PIE DE PÁGINA */    .nav {
+        bottom:18px;
+        border-radius:0 0 10px 10px;
+    }
+
+}
+
+/* PLATILLOS *//* V2: alineación editorial inspirada en el cartel original */
+.dish {
+    display:grid;
+    grid-template-columns:104px minmax(0,1fr);
+    align-items:center;
+    gap:12px;
+    padding:15px 4px;
+    min-height:0;
+}
+
+.dish .emblem {
+    width:96px;
+    height:150px;
+    flex:none;
+    object-fit:contain;
+    object-position:center center;
+    display:block;
+    margin:auto;
+    border-radius:50%;
+    padding:0px;
+}
+
+.details {
+    min-width:0;
+    width:100%;
+}
+
+.dish-heading {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap: 8px;
+    margin-bottom:7px;
+}
+
+.dish h2 {
+    font-family:Impact,'Arial Narrow',Georgia,serif;
+    font-size:clamp(21px,6vw,30px);
+    line-height:1;
+    margin:0;
+    letter-spacing:.7px;
+    white-space:normal;
+}
+
+.dish .price {
+    flex:none;
+    margin:0;
+    padding: 4px 7px;
+    font-size:25px;
+}
+
+.ingredients {
+    font-size:16px;
+    line-height:1.42;
+    margin:0;
+}
+
+.slogan {
+    margin:7px 0 0;
+    font-size:16px;
+}
+
+/* EXTRAS */.extras {
+    background:#f5dfb7 url('') center/cover;
+}
+
+.extras-grid {
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:10px 5px;
+    margin-top:12px;
+}
+
+.extra-item {
+    display:flex;
+    align-items:center;
+    gap:5px;
+    min-width:0;
+    font:16px Georgia,serif;
+}
+
+.extra-item img {
+    width:36px;
+    height:36px;
+    object-fit:contain;
+    flex:none;
+    mix-blend-mode:multiply;
+}
+
+.extras h3,.drinks h3,.style-title {
+    font-family:Impact,'Arial Narrow',Georgia,serif;
+    letter-spacing:2px;
+    color:#32170f;
+}
+
+/* BEBIDAS */.drinks-layout {
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.drinks-layout ul {
+    flex:1;
+    padding-left:18px;
+}
+
+.drinks-layout img {
+    width:86px;
+    height:100px;
+    object-fit:contain;
+    mix-blend-mode:multiply;
+}
+
+/* PIDE TU BURRO CON ESTILO */.styles {
+    margin:14px;
+    padding:13px 12px 15px;
+    border:2px solid #603720;
+    border-radius:8px;
+    background:#f4dfb8;
+    box-shadow:inset 0 0 0 2px #c49a5e;
+}
+
+.styles .style-title {
+    text-align:center;
+    font-size:19px;
+    font-weight:900;
+    margin:0 0 10px;
+    background:#4b2418;
+    color:#f5dfb7;
+    padding:7px 4px;
+    letter-spacing:1.4px;
+}
+
+.style-item {
+    display:grid;
+    grid-template-columns:32px 92px 18px minmax(0,1fr);
+    align-items:center;
+    gap:5px;
+    padding:4px 0;
+    border-bottom:1px dashed #c5a16b;
+}
+
+.style-item:last-child {
+    border-bottom:0;
+}
+
+.style-item img {
+    width:30px;
+    height:30px;
+    object-fit:contain;
+    border-radius:50%;
+    mix-blend-mode:multiply;
+}
+
+.style-item strong {
+    font:900 16px Impact,'Arial Narrow',Georgia,serif;
+    letter-spacing:.3px;
+}
+
+.style-item span {
+    color:#8a261d;
+    font-weight:bold;
+    text-align:center;
+}
+
+.style-item small {
+    font:16px Georgia,serif;
+}
+
+/* NOVEDADES Y CONTENIDO PROMOCIONAL */.longhorn-card {
+    margin:14px;
+    padding:12px;
+    border:2px solid #5a2c1b;
+    background:#f5dfb7;
+    border-radius:9px;
+    text-align:center;
+}
+
+.longhorn-card img {
+    width:100%;
+    height:auto;
+    display:block;
+    mix-blend-mode:multiply;
+}
+
+.longhorn-card .longhorn-note {
+    font:italic 14px Georgia,serif;
+    color:#6a321e;
+    margin-top:7px;
+}
+
+.promo {
+    padding:14px;
+}
+
+@media(max-width:370px) {
+
+/* PLATILLOS */    .dish {
+        grid-template-columns:84px minmax(0,1fr);
+        gap:8px;
+    }
+
+    .dish .emblem {
+        width:80px;
+        height:80px;
+    }
+
+    .dish h2 {
+        font-size:21px;
+    }
+
+/* EXTRAS */    .extra-item {
+        font-size:11px;
+    }
+
+    .extra-item img {
+        width:30px;
+        height:30px;
+    }
+
+/* PIDE TU BURRO CON ESTILO */    .style-item {
+        grid-template-columns:28px 82px 14px minmax(0,1fr);
+    }
+
+    .style-item small {
+        font-size:11px;
+    }
+
+}
+
+/* ESTILOS COMPLEMENTARIOS */@font-face {
+    font-family:'Western';
+    src:url('WEST____.TTF') format('truetype');
+    font-display:swap;
+}
+
+/* VARIABLES Y BASE */:root {
+    --font-title:'Western','Oswald',serif;
+    --font-text:'Lora',Georgia,serif;
+}
+
+/* SECCIONES Y TÍTULOS */.section-title,.dish h2,.extras h3,.drinks h3,.styles .style-title,.style-item strong,.contact-card h3 {
+    -webkit-text-stroke:1px currentColor;
+    paint-order:stroke fill;
+    text-shadow:none;
+}
+
+.section-title,.dish h2,.extras h3,.drinks h3,.styles .style-title,.style-item strong,.contact-card h3 {
+    font-family:var(--font-title);
+    font-weight:700;
+    -webkit-text-stroke:.4px currentColor;
+}
+
+/* PLATILLOS */.dish.invertido {
+    grid-template-columns:minmax(0,1fr) 130px;
+}
+
+.dish.invertido .emblem {
+    order:2;
+}
+
+.dish.invertido .details {
+    text-align:right;
+}
+
+.dish.invertido .dish-heading {
+    flex-direction:row-reverse;
+}
+
+.dish.invertido .ingredients {
+    list-style-position:inside;
+    padding:0;
+}
+
+@media(max-width:370px) {
+    .dish.invertido {
+        grid-template-columns:minmax(0,1fr) 100px;
+    }
+
+}
+
+/* NOVEDADES Y CONTENIDO PROMOCIONAL */.final {
+    padding:14px;
+}
+
+.final img {
+    width:100%;
+    height:auto;
+    display:block;
+    border:4px solid #3b1e13;
+    border-radius:8px;
+}
+
+.final img {
+    width:85%;
+    margin:auto;
+}
+
+.mapa {
+    width: 100%;
+    max-width: 430px;
+    margin: 0 auto;
+    padding: 0 12px;
+    box-sizing: border-box;
+}
+
+.mapa iframe {
+    width: 100%;
+    height: clamp(280px, 80vw, 450px);
+    border: 0;
+    display: block;
+    box-sizing: border-box;
+}
