@@ -898,23 +898,22 @@ body {
     gap: 16px;
 }
 
-css
-*, *::before, *::after {
-    box-sizing: border-box;
+* {
+  box-sizing: border-box;
 }
 
-img {
-    max-width: 100%;
-    height: auto;
+img, video {
+  max-width: 100%;
+  height: auto;
 }
 
 @media (max-width: 768px) {
-    .contact-card {
-        width: 90%;
-        margin: 0 auto;
-    }
+  body {
+    overflow-x: hidden;
+  }
 
-    .social-links {
-        flex-wrap: wrap;
-    }
+  .contenedor {
+    width: 100%;
+    flex-direction: column;
+  }
 }
