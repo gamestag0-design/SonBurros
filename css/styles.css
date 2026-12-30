@@ -909,12 +909,3 @@ html, body {
   max-width: 100%;
 }
 
-html {
-  -webkit-text-size-adjust: 100%;
-  text-size-adjust: 100%;
-}
-
-.ingredients,
-.ingredients * {
-  font-size: 18px !important;
-}
