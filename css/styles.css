@@ -404,7 +404,7 @@ body {
 .extras-grid {
     display:grid;
     grid-template-columns:repeat(3,minmax(0,1fr));
-    gap:18px 12px;
+    gap:10px 5px;
     margin-top:12px;
 }
 
