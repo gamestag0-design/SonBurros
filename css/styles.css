@@ -898,22 +898,13 @@ body {
     gap: 16px;
 }
 
+html, body {
+  width: 100%;
+  margin: 0;
+  overflow-x: hidden;
+}
+
 * {
   box-sizing: border-box;
-}
-
-img, video {
   max-width: 100%;
-  height: auto;
-}
-
-@media (max-width: 768px) {
-  body {
-    overflow-x: hidden;
-  }
-
-  .contenedor {
-    width: 100%;
-    flex-direction: column;
-  }
 }
