@@ -394,7 +394,7 @@ body {
 
 .slogan {
     margin:7px 0 0;
-    font-size:16px;
+    font-size:18px;
 }
 
 /* EXTRAS */.extras {
@@ -411,9 +411,9 @@ body {
 .extra-item {
     display:flex;
     align-items:center;
-    gap:3px;
+    gap:1px;
     min-width:0;
-    font:14px Georgia,serif;
+    font:16px Georgia,serif;
 }
 
 .extra-item img {
@@ -908,4 +908,3 @@ html, body {
   box-sizing: border-box;
   max-width: 100%;
 }
-
