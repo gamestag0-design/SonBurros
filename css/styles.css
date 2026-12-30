@@ -938,3 +938,8 @@ html {
         height: 100px;
     }
 }
+
+.dish .details .ingredients li {
+    font-size: 18px !important;
+    color: red !important;
+}
